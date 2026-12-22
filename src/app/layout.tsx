@@ -1,4 +1,5 @@
 import { createMetadata } from "@/lib/metadata";
+import type { Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
@@ -14,6 +15,10 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+
+export const viewport: Viewport = {
+  themeColor: "#000000",
+};
 
 export const metadata = createMetadata({
   siteUrl: "https://example.com",
